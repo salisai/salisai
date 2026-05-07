@@ -1,14 +1,14 @@
 ### Sayed Ali Shah
 
-Hi, I am an AI Engineer focused on LLM engineering, agentic systems, RAG pipelines, and n8n automation.
+Hi, I am an AI Engineer focused on LLM engineering, agentic systems, RAG pipelines, AI audio pipelines and business automation.
 I build things. Would love to connect. Feel free.
 
 
 #### Links
 
-- **LinkedIn** — [linkedin.com/in/sayed-ali-shah](#)
 - **X** — [x.com/salysnet](#)
-- **website** — [sayedalishah.com](#)
-- **gmail** — [isayedalishah@gmail.com](#)
+- **LinkedIn** — [linkedin.com/in/sayed-ali-shah](#)
+- **Website** — [sayedalishah.com](#)
+- **Gmail** — [isayedalishah@gmail.com](#)
 - **Medium** - [https://medium.com/@salisai](#)
 - **HuggingFace** - [https://huggingface.co/salisai](#)
