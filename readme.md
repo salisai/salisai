@@ -1,4 +1,4 @@
-Hi, I am an AI Engineer focused on AI engineering and inference.
+Hi, I'm Ali, focused on AI engineering and inference.
 
 
 #### Links
